@@ -1,0 +1,19 @@
+{
+  "name": "barcelo-sobretot",
+  "version": "0.2.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview",
+    "test": "playwright test",
+    "test:static": "node tests/smoke-static.mjs"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.56.0",
+    "typescript": "^5.9.3",
+    "vite": "^7.2.0"
+  },
+  "engines": { "node": "^20.19.0 || >=22.12.0" }
+}

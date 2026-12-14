@@ -1,0 +1,830 @@
+{
+  "title": "Barceló, sobretot",
+  "language": "ca",
+  "source": "Copia de portada.pdf",
+  "view": {
+    "width": 256,
+    "height": 144
+  },
+  "scenes": [
+    {
+      "id": "00-portada",
+      "title": "Portada",
+      "kind": "cover",
+      "sourcePage": 1,
+      "status": "ready",
+      "visualAssets": [
+        {
+          "id": "portada-fons",
+          "file": "assets/scenes/00-portada/background.png",
+          "layer": 0,
+          "status": "final"
+        }
+      ],
+      "narrativeFragments": [],
+      "animationCues": [],
+      "audioCues": [],
+      "transitionIn": {
+        "type": "fade"
+      },
+      "transitionOut": {
+        "type": "fade"
+      }
+    },
+    {
+      "id": "01-proleg",
+      "title": "Pròleg",
+      "sourcePage": 2,
+      "status": "ready",
+      "shots": [],
+      "visualAssets": [
+        {
+          "id": "proleg-fons",
+          "file": "assets/scenes/01-proleg/background.png",
+          "layer": 0,
+          "status": "final"
+        }
+      ],
+      "narrativeFragments": [
+        {
+          "text": "Aquest text, per molt que el tema central sigui Miquel Barceló, no és exactament sobre ell. És més bé un entramat de relacions que per un motiu o altre tenen el pintor mallorquí al mig. Agafant com a referents la teoria de les 6 persones, per la qual qualsevol persona està a 5 persones de distància de qualsevol persona del món; i l’efecte papallona, que explica com una petita alteració d’un element inicial pot provocar un gran impacte en la forma final, es teixeix una història que segueix un seguit de personatges que aparentment no tenen res a veure."
+        }
+      ],
+      "animationCues": [],
+      "audioCues": [],
+      "transitionIn": {
+        "type": "fade"
+      },
+      "transitionOut": {
+        "type": "fade"
+      }
+    },
+    {
+      "id": "02-bicicleta",
+      "title": "El noi amb bicicleta",
+      "sourcePage": 3,
+      "status": "ready",
+      "shots": [],
+      "visualAssets": [
+        {
+          "id": "bici-fons",
+          "file": "assets/scenes/02-bicicleta/background.png",
+          "layer": 0,
+          "status": "final"
+        }
+      ],
+      "narrativeFragments": [
+        {
+          "text": "Un noi pedaleja concentrat pel mig del camp mallorquí. Busca la possessió d’un reconegut pintor admirat, amb l’objectiu d’entregar-li una carta,"
+        },
+        {
+          "text": "de fer-li saber la seva devoció per ell i, si Déu vol, que el deixi treballar amb ell."
+        }
+      ],
+      "animationCues": [],
+      "audioCues": [],
+      "transitionIn": {
+        "type": "fade"
+      },
+      "transitionOut": {
+        "type": "cut"
+      }
+    },
+    {
+      "id": "03-possessio",
+      "title": "La possessió",
+      "sourcePage": 3,
+      "status": "ready",
+      "shots": [
+        "finca",
+        "murada"
+      ],
+      "visualAssets": [
+        {
+          "id": "finca",
+          "file": "assets/scenes/03-possessio/background.png",
+          "layer": 0,
+          "status": "final",
+          "shot": "finca"
+        },
+        {
+          "id": "murada",
+          "file": "assets/scenes/04-carta-i-vent/background.png",
+          "layer": 0,
+          "status": "final",
+          "shot": "murada"
+        }
+      ],
+      "narrativeFragments": [
+        {
+          "text": "Arriba. Una finca rural de la Mallorca profunda s’erigeix davant ell, amb una gran casa presidida per un antic molí, sense aspes, i un llarg",
+          "shot": "finca"
+        },
+        {
+          "text": "hivernacle amb les parets pintades d’un color obscur. Resulten, però, inaccessibles per mor de la barrera i la murada de paret seca que la"
+        },
+        {
+          "text": "protegeixen. Es conforma, doncs, amb deixar la carta entre dues pedres de la murada, amb esperances de que un bon dia, si",
+          "shot": "murada"
+        },
+        {
+          "text": "l’artista mai se n’adona que algú l’ha posat allà, decideixi llegir-la i contestar-la."
+        }
+      ],
+      "animationCues": [],
+      "audioCues": [],
+      "transitionIn": {
+        "type": "cut"
+      },
+      "transitionOut": {
+        "type": "cut"
+      }
+    },
+    {
+      "id": "04-carta-i-vent",
+      "title": "La carta i el vent",
+      "sourcePage": 4,
+      "status": "ready",
+      "shots": [],
+      "visualAssets": [
+        {
+          "id": "carta",
+          "file": "assets/scenes/04-carta-i-vent/background.png",
+          "layer": 0,
+          "status": "final"
+        }
+      ],
+      "narrativeFragments": [
+        {
+          "text": "Aquesta mai rep resposta, però: la ventisca se l’emporta i acaba dalt d’un arbre, inaccessible."
+        }
+      ],
+      "animationCues": [],
+      "audioCues": [],
+      "transitionIn": {
+        "type": "cut"
+      },
+      "transitionOut": {
+        "type": "dissolve"
+      }
+    },
+    {
+      "id": "05-sagrada-familia",
+      "title": "La Sagrada Família",
+      "sourcePage": 4,
+      "status": "ready",
+      "shots": [],
+      "visualAssets": [
+        {
+          "id": "sagrada",
+          "file": "assets/scenes/05-sagrada-familia/background.png",
+          "layer": 0,
+          "status": "final"
+        }
+      ],
+      "narrativeFragments": [
+        {
+          "text": "La que si que rep resposta és una de la Junta de la Sagrada Família, que informa a l’inquilí que és un dels tres artistes que en el proper any"
+        },
+        {
+          "text": "podrà ser elegit com a encarregat d’acabar la majestuosa Façana de la Glòria del temple expiatori barceloní."
+        }
+      ],
+      "animationCues": [],
+      "audioCues": [],
+      "transitionIn": {
+        "type": "dissolve"
+      },
+      "transitionOut": {
+        "type": "fade"
+      }
+    },
+    {
+      "id": "06-barcelona",
+      "title": "L'origen del cognom Barceló",
+      "sourcePage": 5,
+      "status": "ready",
+      "shots": [
+        "barcelona",
+        "mapa"
+      ],
+      "visualAssets": [
+        {
+          "id": "barcelona",
+          "file": "assets/scenes/05-sagrada-familia/background.png",
+          "layer": 0,
+          "status": "final",
+          "shot": "barcelona"
+        },
+        {
+          "id": "mapa",
+          "file": "assets/scenes/06-barcelona/background.png",
+          "layer": 0,
+          "status": "final",
+          "shot": "mapa"
+        }
+      ],
+      "narrativeFragments": [
+        {
+          "text": "Barceló(na). L’artista esboça una rialla. És com si l’encàrrec estàs fet per ell. Però d’on ve aquest topònim? Doncs de Barcelona, d’on sinó? Més",
+          "shot": "barcelona"
+        },
+        {
+          "text": "concretament, el cognom troba els seus origens a la conquesta cristiana de Jaume I de l’illa de Mallorca del s. XIII. Barceló ve del gentilici"
+        },
+        {
+          "text": "Barcelon de Barcelona, que amb el temps va perdre la N. Tal com es recull en el Llibre de Repartiement de 1232 en que es declara el repartiment de",
+          "shot": "mapa"
+        },
+        {
+          "text": "l’illa a diversos llinatges de famílies catalanes, als Barceló, encapçalats per Miquel Barceló, els pertoca una sèrie de"
+        },
+        {
+          "text": "terrenys, especialment a Ciutat de Mallorca, i més en específic a l’est de l’illa, a Felanitx."
+        }
+      ],
+      "animationCues": [],
+      "audioCues": [],
+      "transitionIn": {
+        "type": "fade"
+      },
+      "transitionOut": {
+        "type": "dissolve"
+      }
+    },
+    {
+      "id": "07-felanitx-manacor",
+      "title": "Felanitx, Manacor i els llibres",
+      "sourcePage": 5,
+      "status": "ready",
+      "shots": [
+        "felanitx",
+        "llibres",
+        "portada"
+      ],
+      "visualAssets": [
+        {
+          "id": "felanitx",
+          "file": "assets/scenes/06-barcelona/background.png",
+          "layer": 0,
+          "status": "final",
+          "shot": "felanitx"
+        },
+        {
+          "id": "llibres",
+          "file": "assets/scenes/08-el-pais-samuel-aranda/diaris.png",
+          "layer": 0,
+          "status": "final",
+          "shot": "llibres"
+        },
+        {
+          "id": "cercle",
+          "file": "assets/scenes/07-felanitx-manacor/background.png",
+          "layer": 0,
+          "status": "final",
+          "shot": "portada"
+        }
+      ],
+      "narrativeFragments": [
+        {
+          "text": "I fins avui dia el cognom perdura en aquesta terra. Felanitx és terra de Barcelós: el meu avi, per exemple. D’altres, com Miquel Barceló,",
+          "shot": "felanitx"
+        },
+        {
+          "text": "periodista, fou un gran cronista mallorquí i amb gran projecció nacional. Va escriure durant un seguit d’anys a El País, i molts dels seus textos"
+        },
+        {
+          "text": "han estat recollits en recopilatoris. Alguns han sigut editats, com «El cercle de Felanitx» (Anagrama, 2023), que recull Miquel Barceló per Miquel",
+          "shot": "portada"
+        },
+        {
+          "text": "Barceló, una sèrie de textos i correspondències amb l’artista, o El terme de Manacor, on va viure el meu avi i d’on sóc jo."
+        }
+      ],
+      "animationCues": [],
+      "audioCues": [],
+      "transitionIn": {
+        "type": "dissolve"
+      },
+      "transitionOut": {
+        "type": "fade"
+      }
+    },
+    {
+      "id": "08-el-pais-samuel-aranda",
+      "title": "El País i Samuel Aranda",
+      "sourcePage": 6,
+      "status": "ready",
+      "shots": [
+        "diaris",
+        "retrat"
+      ],
+      "visualAssets": [
+        {
+          "id": "diaris",
+          "file": "assets/scenes/08-el-pais-samuel-aranda/diaris.png",
+          "layer": 0,
+          "status": "final",
+          "shot": "diaris"
+        },
+        {
+          "id": "retrat",
+          "file": "assets/scenes/08-el-pais-samuel-aranda/retrat.png",
+          "layer": 0,
+          "status": "final",
+          "shot": "retrat"
+        }
+      ],
+      "narrativeFragments": [
+        {
+          "text": "Però tornem a El País. L’artista, a més d’una carta amb la possible invitació a acabar el temple de Gaudí, també en rebé una altra. Una altra",
+          "shot": "diaris"
+        },
+        {
+          "text": "invitació, aquest cop a participar al commemoratiu dels 50 anys del diari. Se’l demanà obrà plàstica relacionada amb la trajectòria de la"
+        },
+        {
+          "text": "publicació, i així ho fé. El 4 de maig s’exposà una sèrie de diaris intervinguts per ell. La seva part del commemoratiu fou immortalitzada i",
+          "shot": "retrat"
+        },
+        {
+          "text": "promocionada en un reportatge realitzat pel reconegut fotoperiodista Samuel Aranda.",
+          "shot": "diaris"
+        }
+      ],
+      "animationCues": [],
+      "audioCues": [],
+      "transitionIn": {
+        "type": "fade"
+      },
+      "transitionOut": {
+        "type": "fade"
+      }
+    },
+    {
+      "id": "09-bar",
+      "title": "La trobada al bar",
+      "sourcePage": 6,
+      "status": "ready",
+      "shots": [
+        "pla-general",
+        "amb-samuel"
+      ],
+      "visualAssets": [
+        {
+          "id": "bar-general",
+          "file": "assets/scenes/09-bar/pla-general/background.png",
+          "layer": 0,
+          "status": "final",
+          "shot": "pla-general"
+        },
+        {
+          "id": "bar-samuel",
+          "file": "assets/scenes/09-bar/amb-samuel/background.png",
+          "layer": 0,
+          "status": "final",
+          "shot": "amb-samuel"
+        }
+      ],
+      "narrativeFragments": [
+        {
+          "text": "El mateix Samuel Aranda que va arribar un dia d’imprevist a la taula on el meu antic company de pis Damià bevia",
+          "shot": "pla-general"
+        },
+        {
+          "text": "una cervesa una tarda d’hivern amb una companya seva. Samuel s’assegué i conversaren.",
+          "shot": "amb-samuel"
+        }
+      ],
+      "animationCues": [],
+      "audioCues": [
+        {
+          "fragment": 0,
+          "sound": "assets/audio/ambient-bar.ogg",
+          "action": "play",
+          "loop": true,
+          "volume": 0.25
+        }
+      ],
+      "transitionIn": {
+        "type": "fade"
+      },
+      "transitionOut": {
+        "type": "fade"
+      }
+    },
+    {
+      "id": "10-documental",
+      "title": "Damià i el documental",
+      "sourcePage": 7,
+      "status": "ready",
+      "shots": [
+        "damia",
+        "entrevista"
+      ],
+      "visualAssets": [
+        {
+          "id": "damia",
+          "file": "assets/scenes/10-documental/damia.png",
+          "layer": 0,
+          "status": "final",
+          "shot": "damia"
+        },
+        {
+          "id": "entrevista",
+          "file": "assets/scenes/10-documental/background.png",
+          "layer": 0,
+          "status": "final",
+          "shot": "entrevista"
+        }
+      ],
+      "narrativeFragments": [
+        {
+          "text": "Damià, el mateix Damià que dies després entregà un documental per a un projeecte que fascinà tant al seu professor que aquest el convidà a",
+          "shot": "damia"
+        },
+        {
+          "text": "participar en un que feia ell. Aquest nou documental versa sobre un pintor lleidatà, molt reconegut al món de l’art contemporani barcelonès."
+        },
+        {
+          "text": "Tant és així, que la tasca del meu antic company fou la d’entrevistar tot aquest seguit d’artistes que estigueren en contacte amb ell; el primer",
+          "shot": "entrevista"
+        },
+        {
+          "text": "d’aquests, Oscar Tusquets, l’arquitecte i dissenyador rere la prestigiosa marca BD design, a la seva vil·la a les afores de la Ciutat Comtal."
+        }
+      ],
+      "animationCues": [],
+      "audioCues": [],
+      "transitionIn": {
+        "type": "fade"
+      },
+      "transitionOut": {
+        "type": "cut"
+      }
+    },
+    {
+      "id": "11-televisor",
+      "title": "El documental i la veu misteriosa",
+      "sourcePage": 7,
+      "status": "ready",
+      "shots": [
+        "trobada",
+        "televisor"
+      ],
+      "visualAssets": [
+        {
+          "id": "trobada",
+          "file": "assets/scenes/10-documental/damia.png",
+          "layer": 0,
+          "status": "final",
+          "shot": "trobada"
+        },
+        {
+          "id": "televisor",
+          "file": "assets/scenes/11-televisor/background.png",
+          "layer": 0,
+          "status": "final",
+          "shot": "televisor"
+        }
+      ],
+      "narrativeFragments": [
+        {
+          "text": "Pocs dies després de registrar l’entrevista, quedo amb Damià, que m’explica la figura del polímata català, en aquell moment encara desconeguda per",
+          "shot": "trobada"
+        },
+        {
+          "text": "a mi i, des de la curiositat i interés per aquest home tan polifacètic, decideixo investigar-lo. Trobo un documental molt recent a Filmin que",
+          "shot": "televisor"
+        },
+        {
+          "text": "devoro en una asseguda, i allà el torno a trobar. Punyeteros mallorquins, sempre per tot. Aquest cop, però, em crida l’atenció una veu. Una veu"
+        },
+        {
+          "text": "que no es veu, pero que em resulta molt familiar, probablement d’algun poble proper al meu. Ho deixo passar."
+        }
+      ],
+      "animationCues": [],
+      "audioCues": [],
+      "transitionIn": {
+        "type": "cut"
+      },
+      "transitionOut": {
+        "type": "fade"
+      }
+    },
+    {
+      "id": "12-les-corts",
+      "title": "Les Corts",
+      "sourcePage": 8,
+      "status": "ready",
+      "shots": [
+        "contrapicat"
+      ],
+      "visualAssets": [
+        {
+          "id": "corts-fons",
+          "file": "assets/scenes/12-les-corts/background.png",
+          "layer": 0,
+          "status": "final",
+          "shot": "contrapicat"
+        },
+        {
+          "id": "corts-finestres",
+          "file": "assets/scenes/12-les-corts/finestres.png",
+          "layer": 1,
+          "status": "final",
+          "shot": "contrapicat",
+          "x": 74,
+          "y": 38,
+          "frames": 16,
+          "frameWidth": 8,
+          "fps": 4,
+          "loop": true,
+          "autoplay": true
+        }
+      ],
+      "narrativeFragments": [
+        {
+          "text": "De cara al següent curs i per una sèrie de circumstàncies de la vida, em veig obligat a mudar-me de pis. Aquest cop, i després de deambular",
+          "shot": "contrapicat"
+        },
+        {
+          "text": "frustradament l’infern immobiliari d’aquesta ciutat, acabo al pis d’uns coneguts del meu poble, a Les Corts."
+        }
+      ],
+      "animationCues": [],
+      "audioCues": [
+        {
+          "fragment": 0,
+          "sound": "assets/audio/ambient-carrer-nit.ogg",
+          "action": "play",
+          "loop": true,
+          "volume": 0.2
+        }
+      ],
+      "transitionIn": {
+        "type": "fade"
+      },
+      "transitionOut": {
+        "type": "cut"
+      }
+    },
+    {
+      "id": "13-xisco-llibre",
+      "title": "Xisco i l'autobiografia",
+      "sourcePage": 8,
+      "status": "ready",
+      "shots": [
+        "porta",
+        "portada",
+        "taller"
+      ],
+      "visualAssets": [
+        {
+          "id": "porta",
+          "file": "assets/scenes/13-xisco-llibre/porta.png",
+          "layer": 0,
+          "status": "final",
+          "shot": "porta"
+        },
+        {
+          "id": "autobiografia",
+          "file": "assets/scenes/13-xisco-llibre/portada.png",
+          "layer": 0,
+          "status": "final",
+          "shot": "portada"
+        },
+        {
+          "id": "taller",
+          "file": "assets/scenes/13-xisco-llibre/taller.png",
+          "layer": 0,
+          "status": "final",
+          "shot": "taller"
+        }
+      ],
+      "narrativeFragments": [
+        {
+          "text": "Un bon dia, un dels meus nous companys de pis, en Xisco, em pica a la porta per demanar-me a veure si tenc un llibre (ja que en tenc molts) que li",
+          "shot": "porta"
+        },
+        {
+          "text": "interessaria llegir. És l’autobiografia del ja anomenat pintor mallorquí, que vaig comprar farà un any, atret per la seva figura.",
+          "shot": "portada"
+        },
+        {
+          "text": "Em diu què el vol llegir perquè un molt amic seu ha començat a fer feina al seu taller.",
+          "shot": "taller"
+        }
+      ],
+      "animationCues": [],
+      "audioCues": [],
+      "transitionIn": {
+        "type": "cut"
+      },
+      "transitionOut": {
+        "type": "dissolve"
+      }
+    },
+    {
+      "id": "14-grafiti",
+      "title": "L'amic de Xisco",
+      "sourcePage": 8,
+      "status": "ready",
+      "shots": [],
+      "visualAssets": [
+        {
+          "id": "grafiti",
+          "file": "assets/scenes/14-grafiti/background.png",
+          "layer": 0,
+          "status": "final"
+        }
+      ],
+      "narrativeFragments": [
+        {
+          "text": "L’investigo, ja que no em sona de res, i me n’adono que és d’un poble molt aprop del meu i, molt probablement, la veu que vaig sentir de fons a"
+        },
+        {
+          "text": "aquell documental de Tusquets. També, quan el busco a Instagram, i veig que és també el dissenyador de la portada del primer disc d’un músic del"
+        },
+        {
+          "text": "meu poble amb el qual vaig compartir escenari aquest estiu, ja que vam tocar al mateix festival."
+        }
+      ],
+      "animationCues": [],
+      "audioCues": [],
+      "transitionIn": {
+        "type": "dissolve"
+      },
+      "transitionOut": {
+        "type": "fade"
+      }
+    },
+    {
+      "id": "15-concert",
+      "title": "El concert i Lluís Vecina",
+      "sourcePage": 9,
+      "status": "ready",
+      "shots": [
+        "concert"
+      ],
+      "visualAssets": [
+        {
+          "id": "concert",
+          "file": "assets/scenes/15-concert/background.png",
+          "layer": 0,
+          "status": "final",
+          "shot": "concert"
+        },
+        {
+          "id": "fletxa",
+          "file": "assets/scenes/15-concert/fletxa.png",
+          "layer": 2,
+          "status": "final",
+          "shot": "concert",
+          "x": 150,
+          "y": 78,
+          "hiddenUntilCue": true
+        }
+      ],
+      "narrativeFragments": [
+        {
+          "text": "Aquest concert va ser gravat per un company meu, i poc després d’això em va mandar tots els arxius del nostre concert. Havia tardat molt perquè",
+          "shot": "concert"
+        },
+        {
+          "text": "tenia altres projectes entre mans. Quan em poso a revisar tot el material me n’adono a una seqüència on es veu el públic, que a primera fila del"
+        },
+        {
+          "text": "meu concert hi ha un jove artista mallorquí (Lluís Vecina), amb el qual no he interactuat mai, però que conec de vista, com molta altra gent de"
+        },
+        {
+          "text": "l’illa. Ignoro aquest fet fins la setmana següent de rebre els videos."
+        }
+      ],
+      "animationCues": [
+        {
+          "fragment": 2,
+          "asset": "fletxa",
+          "action": "show"
+        }
+      ],
+      "audioCues": [],
+      "transitionIn": {
+        "type": "fade"
+      },
+      "transitionOut": {
+        "type": "cut"
+      }
+    },
+    {
+      "id": "16-teatre",
+      "title": "L'obra de teatre",
+      "sourcePage": 9,
+      "status": "ready",
+      "shots": [],
+      "visualAssets": [
+        {
+          "id": "reunio",
+          "file": "assets/scenes/16-teatre/background.png",
+          "layer": 0,
+          "status": "final"
+        }
+      ],
+      "narrativeFragments": [
+        {
+          "text": "Una tarda d’octubre, em reuneixo amb uns amics catalans que han escrit una obra de teatre i em volen per a fer la música d’aquesta. A tot això, un"
+        },
+        {
+          "text": "d’aquests amics, que treballa amb l’artista barceloní Frederic Amat, em conta que"
+        },
+        {
+          "text": "justament un mallorquí que parla com jo ha començat a treballar amb Amat."
+        }
+      ],
+      "animationCues": [],
+      "audioCues": [],
+      "transitionIn": {
+        "type": "cut"
+      },
+      "transitionOut": {
+        "type": "cut"
+      }
+    },
+    {
+      "id": "17-camiseta",
+      "title": "La camiseta",
+      "sourcePage": 9,
+      "status": "ready",
+      "shots": [
+        "mobil",
+        "camiseta"
+      ],
+      "visualAssets": [
+        {
+          "id": "mobil",
+          "file": "assets/scenes/16-mobil-camiseta/mobil.png",
+          "layer": 0,
+          "status": "final",
+          "shot": "mobil"
+        },
+        {
+          "id": "camiseta",
+          "file": "assets/scenes/16-mobil-camiseta/camiseta.png",
+          "layer": 0,
+          "status": "final",
+          "shot": "camiseta"
+        }
+      ],
+      "narrativeFragments": [
+        {
+          "text": "Per la meva sorpresa, aquest artista no és ni més ni menys que el mateix que vaig reconèixer a la gravació del meu concert cantant a ple pulmó a",
+          "shot": "mobil"
+        },
+        {
+          "text": "primera fila, que casualment, quan em mostren una foto seva per corroborar si es ell, em me n’adono que porta una camiseta q em resulta familiar",
+          "shot": "camiseta"
+        }
+      ],
+      "animationCues": [],
+      "audioCues": [],
+      "transitionIn": {
+        "type": "cut"
+      },
+      "transitionOut": {
+        "type": "fade"
+      }
+    },
+    {
+      "id": "18-fi",
+      "title": "Fi",
+      "sourcePage": 9,
+      "status": "ready",
+      "shots": [
+        "fi"
+      ],
+      "visualAssets": [
+        {
+          "id": "fi",
+          "file": "assets/scenes/18-fi/background.png",
+          "layer": 0,
+          "status": "final",
+          "shot": "fi"
+        }
+      ],
+      "narrativeFragments": [
+        {
+          "text": "Fi"
+        }
+      ],
+      "animationCues": [],
+      "audioCues": [],
+      "transitionIn": {
+        "type": "fade"
+      },
+      "transitionOut": {
+        "type": "fade"
+      }
+    }
+  ]
+}

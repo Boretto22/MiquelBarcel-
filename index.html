@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="ca">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="dark">
+  <title>Barceló, sobretot</title>
+</head>
+<body data-state="loading">
+  <main id="frame" aria-label="Barceló, sobretot">
+    <div id="picture">
+      <canvas id="scene" aria-hidden="true"></canvas>
+      <p id="pending" class="note" hidden></p>
+    </div>
+
+    <section id="textbox" hidden>
+      <p id="text" aria-hidden="true"></p>
+      <p id="spoken" class="sr-only" aria-live="polite"></p>
+      <span id="more" aria-hidden="true" hidden>▼</span>
+      <p id="hint" hidden>Fes clic o prem espai per continuar.</p>
+    </section>
+
+    <section id="cover" hidden>
+      <h1>Barceló, sobretot</h1>
+      <button id="start" type="button">Començar</button>
+    </section>
+
+    <button id="open-pause" type="button" aria-label="Pausa">‖</button>
+
+    <dialog id="pause" aria-labelledby="pause-title">
+      <h2 id="pause-title">Pausa</h2>
+      <div id="pause-main">
+        <button type="button" data-action="resume">Continuar</button>
+        <label class="row">Volum <input id="volume" type="range" min="0" max="100" step="5"></label>
+        <label class="row"><input id="mute" type="checkbox"> Silenci</label>
+        <label class="row"><input id="typewriter" type="checkbox"> Escriptura progressiva</label>
+        <button type="button" data-action="fullscreen">Pantalla completa</button>
+        <button type="button" data-action="restart">Reiniciar</button>
+      </div>
+      <div id="pause-confirm" hidden>
+        <p>Vols tornar a començar des de la portada?</p>
+        <button type="button" data-action="confirm-restart">Sí, reiniciar</button>
+        <button type="button" data-action="cancel-restart">Cancel·lar</button>
+      </div>
+    </dialog>
+
+    <p id="error" class="note" role="alert" hidden></p>
+  </main>
+  <script type="module" src="/src/main.ts"></script>
+</body>
+</html>
